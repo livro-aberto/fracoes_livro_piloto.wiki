@@ -1,6 +1,6 @@
 Texto para o estudante nos capítulos ímpares: Francisco Mattos (franciscomattos)
 
-Atividades gerais nos capítulos ímpares:  Letícia Rangel (leticiarangel)
+Atividades gerais nos capítulos ímpares:  Estela Nunes (estelanunes)
 
 Texto para o estudante nos capítulos pares:
 
@@ -10,7 +10,7 @@ Atividades eletrônicas e recursos digitais: Humberto Bortolossi (hjbortol)
 
 Texto para o professor: Ana Paula Pereira (anaperei)
 
-Revisão interna: Letícia Rangel (leticiarangel)
+Revisão interna: Estela Nunes (estelanunes)
 
 Revisão externa e teste do material: Francisco Mattos (franciscomattos)
 
