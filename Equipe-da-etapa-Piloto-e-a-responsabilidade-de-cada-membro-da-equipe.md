@@ -1,5 +1,3 @@
-Equipe da etapa Piloto e a responsabilidade de cada membro da equipe
-
 Texto para o estudante nos capítulos ímpares: Francisco Mattos (franciscomattos)
 Atividades gerais nos capítulos ímpares:  Letícia Rangel (leticiarangel)
 
