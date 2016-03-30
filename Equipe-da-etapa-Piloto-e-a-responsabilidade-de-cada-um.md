@@ -2,7 +2,7 @@ Texto para o estudante nos capítulos ímpares: Francisco Mattos (franciscomatto
 
 Atividades gerais nos capítulos ímpares:  Estela Nunes (estelanunes)
 
-Texto para o estudante nos capítulos pares:
+Texto para o estudante nos capítulos pares: Ana Paula Pereira (anaperei)
 
 Atividades gerais nos capítulos pares: Humberto Bortolossi (hjbortol)
 
