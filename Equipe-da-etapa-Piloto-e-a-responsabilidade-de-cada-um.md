@@ -2,13 +2,13 @@ Texto para o estudante nos capítulos ímpares: Francisco Mattos (franciscomatto
 
 Atividades gerais nos capítulos ímpares:  Estela Nunes (estelanunes)
 
-Texto para o estudante nos capítulos pares: Ana Paula Pereira (anaperei)
+Texto para o estudante nos capítulos pares: 
 
 Atividades gerais nos capítulos pares: Humberto Bortolossi (hjbortol)
 
 Atividades eletrônicas e recursos digitais: Humberto Bortolossi (hjbortol)
 
-Texto para o professor: Ana Paula Pereira (anaperei)
+Texto para o professor: 
 
 Revisão interna: Estela Nunes (estelanunes)
 
